@@ -1,30 +1,3 @@
-Ran inspect workspace and Git repositories
-Ran inspect installed .NET SDKs, runtimes, and packs
-Ran verify repository configs and expected artifacts
-Analyzed audit_sqlite_and_accounting.py:L1-411
-Analyzed verify_proposed_corrections.py:L1-131
-Analyzed audit-suite-report.txt:L1-21
-Analyzed proposed-corrections-verification.txt:L1-11
-Analyzed spec-correction-patches.md:L1-75
-Analyzed registry-schema.sql:L1-48
-Analyzed optional-cheque-events-schema.sql:L1-27
-Analyzed company-schema.sql:L1-800
-Analyzed company-schema.sql:L801-960
-Analyzed accounting-and-fifo-posting-spec.md:L1-145
-Analyzed phase7.5-master-specification.md:L1-86
-Analyzed v1-scope-and-readiness-gates.md:L1-100
-Analyzed company-schema.sql:L715-815
-Analyzed numeric-and-rounding-spec.md:L1-98
-Analyzed authoritative-test-fixtures.md:L1-124
-Analyzed 01-architecture-audit.md:L1-58
-Analyzed 02-numeric-model-audit.md:L1-36
-Analyzed 03-sqlite-schema-audit.md:L1-50
-Analyzed 04-accounting-and-fifo-audit.md:L1-54
-Analyzed 05-tax-and-statutory-audit.md:L1-40
-Analyzed 06-test-fixture-verification.md:L1-59
-Analyzed 07-v1-scope-and-delivery-audit.md:L1-41
-Analyzed revised-sqlite-schema.sql:L1-45
-Analyzed WinFormsApp1.csproj:L1-11
 
 # LedgerDesk — Phase 8 Preflight: Read-Only Repository & Environment Audit
 
